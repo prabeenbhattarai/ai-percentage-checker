@@ -1,0 +1,1 @@
+# ai-percentage-checker
